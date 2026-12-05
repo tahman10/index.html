@@ -1,1 +1,259 @@
 
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sistem Informasi A</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Rubik+Spray+Paint&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="hero">
+
+    <!-- Dekorasi background -->
+    <div class="neon-circle circle-one"></div>
+    <div class="neon-circle circle-two"></div>
+    <div class="grid-pattern"></div>
+
+    <div class="hero-container">
+
+        <!-- Bagian teks -->
+        <div class="hero-text">
+
+            <span class="header-label">
+                ✦ STUDENT CLASS PORTAL ✦
+            </span>
+
+            <h1 class="graffiti-title">
+                SISTEM<br>
+                INFORMASI
+                <span class="title-a">A</span>
+            </h1>
+
+            <div class="neon-line"></div>
+
+            <h2 class="hero-slogan">
+                CONNECT <span>•</span>
+                LEARN <span>•</span>
+                INNOVATE
+            </h2>
+
+            <p class="hero-description">
+                Platform Informasi dan Komunikasi
+                Mahasiswa Sistem Informasi A.
+            </p>
+
+            <a href="#beranda" class="hero-button">
+                JELAJAHI WEBSITE <span>→</span>
+<a href="login.html" class="dashboard-button">
+    LOGIN PORTAL ↗
+</a>
+        </div>
+
+        <!-- Ilustrasi vektor teknologi -->
+        <div class="hero-illustration">
+
+            <svg viewBox="0 0 500 420"
+                 xmlns="http://www.w3.org/2000/svg"
+                 role="img"
+                 aria-label="Ilustrasi laptop dan teknologi digital">
+
+                <defs>
+                    <linearGradient id="neonGradient"
+                        x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#00F5FF"/>
+                        <stop offset="100%" stop-color="#A855F7"/>
+                    </linearGradient>
+
+                    <filter id="glow">
+                        <feGaussianBlur stdDeviation="5"
+                            result="blur"/>
+                        <feMerge>
+                            <feMergeNode in="blur"/>
+                            <feMergeNode in="SourceGraphic"/>
+                        </feMerge>
+                    </filter>
+                </defs>
+
+                <!-- Lingkaran utama -->
+                <circle cx="250" cy="205" r="155"
+                    fill="none"
+                    stroke="#263B69"
+                    stroke-width="2"
+                    stroke-dasharray="8 12"/>
+
+                <circle cx="250" cy="205" r="125"
+                    fill="#111A35"
+                    stroke="url(#neonGradient)"
+                    stroke-width="2"
+                    opacity="0.9"/>
+
+                <!-- Laptop -->
+                <g filter="url(#glow)">
+
+                    <rect x="145" y="120"
+                        width="210" height="145"
+                        rx="12"
+                        fill="#101A32"
+                        stroke="#00F5FF"
+                        stroke-width="4"/>
+
+                    <rect x="158" y="133"
+                        width="184" height="117"
+                        rx="5"
+                        fill="#172B4D"/>
+
+                    <!-- Kode di layar -->
+                    <path d="M185 165 L170 180 L185 195"
+                        fill="none"
+                        stroke="#00F5FF"
+                        stroke-width="5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"/>
+
+                    <path d="M315 165 L330 180 L315 195"
+                        fill="none"
+                        stroke="#A855F7"
+                        stroke-width="5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"/>
+
+                    <path d="M270 158 L235 202"
+                        stroke="#FFFFFF"
+                        stroke-width="4"
+                        stroke-linecap="round"/>
+
+                    <path d="M205 220 H295"
+                        stroke="#00F5FF"
+                        stroke-width="3"
+                        stroke-linecap="round"/>
+
+                    <!-- Keyboard -->
+                    <path d="M125 265 H375 L405 290
+                        Q410 300 395 300 H105
+                        Q90 300 95 290 Z"
+                        fill="#172B4D"
+                        stroke="#A855F7"
+                        stroke-width="3"/>
+
+                    <path d="M195 280 H305"
+                        stroke="#00F5FF"
+                        stroke-width="4"
+                        stroke-linecap="round"/>
+
+                </g>
+
+                <!-- Ikon cloud -->
+                <g fill="#111A35"
+                   stroke="#00F5FF"
+                   stroke-width="3">
+                    <path d="M80 105
+                        C65 105 60 85 75 78
+                        C78 55 110 55 118 75
+                        C140 70 150 100 130 110 Z"/>
+                </g>
+
+                <!-- Ikon database -->
+                <g fill="#111A35"
+                   stroke="#A855F7"
+                   stroke-width="3">
+                    <ellipse cx="400" cy="110"
+                        rx="30" ry="12"/>
+                    <path d="M370 110 V150
+                        C370 165 430 165 430 150 V110"/>
+                    <path d="M370 130
+                        C370 145 430 145 430 130"/>
+                </g>
+
+                <!-- Jalur sirkuit -->
+                <g fill="none"
+                   stroke="url(#neonGradient)"
+                   stroke-width="3">
+                    <path d="M95 200 H45 V250"/>
+                    <path d="M405 220 H455 V270"/>
+                    <path d="M250 45 V75"/>
+                </g>
+
+                <g fill="#00F5FF" filter="url(#glow)">
+                    <circle cx="45" cy="250" r="6"/>
+                    <circle cx="455" cy="270" r="6"/>
+                    <circle cx="250" cy="45" r="6"/>
+                </g>
+
+                <!-- Bintang dekorasi -->
+                <g fill="#FFFFFF">
+                    <circle cx="105" cy="300" r="3"/>
+                    <circle cx="390" cy="320" r="4"/>
+                    <circle cx="350" cy="65" r="3"/>
+                    <circle cx="150" cy="65" r="4"/>
+                </g>
+
+            </svg>
+
+            <span class="tech-label">DIGITAL GENERATION</span>
+
+        </div>
+
+    </div>
+
+    <div class="hero-bottom">
+        <span>WELCOME TO OUR CLASS</span>
+        <span>EST. 2026</span>
+    </div>
+
+</header>
+
+<!-- Konten website selanjutnya -->
+<main>
+
+    <section id="beranda">
+        <h2>Selamat Datang!</h2>
+        <p>
+            Selamat datang di website resmi kelas
+            Sistem Informasi A.
+        </p>
+    </section>
+
+    <section id="tentang">
+        <h2>Tentang Kelas</h2>
+        <p>
+            Sistem Informasi A merupakan komunitas
+            mahasiswa yang belajar dan berkembang
+            bersama dalam bidang teknologi informasi.
+        </p>
+    </section>
+
+    <section id="informasi">
+        <h2>Informasi Kelas</h2>
+        <ul>
+            <li>Jadwal Perkuliahan</li>
+            <li>Informasi Tugas</li>
+            <li>Materi Perkuliahan</li>
+            <li>Pengumuman Kelas</li>
+        </ul>
+    </section>
+
+    <section id="kontak">
+        <h2>Kontak Kelas</h2>
+        <p>Hubungi admin kelas untuk informasi lebih lanjut.</p>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Sistem Informasi A. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

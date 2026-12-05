@@ -1,0 +1,518 @@
+
+/* =========================
+   GLOBAL STYLE
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #080D1C;
+    color: #E2E8F0;
+}
+
+/* =========================
+   HERO HEADER
+========================= */
+
+.hero {
+    position: relative;
+    min-height: 650px;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+
+    background:
+        radial-gradient(
+            circle at 75% 45%,
+            rgba(88, 28, 135, 0.25),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 20% 20%,
+            rgba(0, 245, 255, 0.13),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #080D1C,
+            #101A35,
+            #17102D
+        );
+
+    padding: 70px 8%;
+}
+
+/* =========================
+   BACKGROUND DECORATION
+========================= */
+
+.grid-pattern {
+    position: absolute;
+    inset: 0;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 245, 255, 0.04) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(0, 245, 255, 0.04) 1px,
+            transparent 1px
+        );
+
+    background-size: 40px 40px;
+    pointer-events: none;
+}
+
+.neon-circle {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(2px);
+    pointer-events: none;
+}
+
+.circle-one {
+    width: 300px;
+    height: 300px;
+    border: 1px solid rgba(0, 245, 255, 0.2);
+    top: -150px;
+    right: -100px;
+}
+
+.circle-two {
+    width: 250px;
+    height: 250px;
+    border: 1px solid rgba(168, 85, 247, 0.25);
+    bottom: -130px;
+    left: -100px;
+}
+
+/* =========================
+   HERO CONTAINER
+========================= */
+
+.hero-container {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 1250px;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-text {
+    flex: 1;
+    max-width: 650px;
+}
+
+/* =========================
+   LABEL
+========================= */
+
+.header-label {
+    display: inline-block;
+
+    padding: 10px 18px;
+    margin-bottom: 25px;
+
+    border: 1px solid #00F5FF;
+    border-radius: 30px;
+
+    color: #00F5FF;
+    background: rgba(0, 245, 255, 0.07);
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+
+    box-shadow: 0 0 15px rgba(0, 245, 255, 0.2);
+}
+
+/* =========================
+   GRAFFITI TITLE
+========================= */
+
+.graffiti-title {
+    font-family: 'Rubik Spray Paint', cursive;
+
+    font-size: clamp(42px, 6vw, 78px);
+    line-height: 1.15;
+
+    color: #00F5FF;
+    letter-spacing: 2px;
+
+    transform: rotate(-2deg);
+    transform-origin: left center;
+
+    text-shadow:
+        0 0 5px #00F5FF,
+        0 0 15px #00F5FF,
+        4px 4px 0 #7C3AED,
+        8px 8px 0 #111827;
+
+    margin-bottom: 25px;
+}
+
+.title-a {
+    display: inline-block;
+
+    color: #FFFFFF;
+
+    font-size: 1.35em;
+
+    text-shadow:
+        0 0 5px #FFFFFF,
+        0 0 15px #A855F7,
+        0 0 30px #A855F7,
+        5px 5px 0 #7C3AED;
+
+    animation: neonPulse 2s infinite alternate;
+}
+
+/* =========================
+   NEON LINE
+========================= */
+
+.neon-line {
+    width: 100px;
+    height: 5px;
+
+    background: linear-gradient(
+        90deg,
+        #00F5FF,
+        #A855F7
+    );
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 0 10px #00F5FF,
+        0 0 20px #A855F7;
+
+    margin-bottom: 25px;
+}
+
+/* =========================
+   SLOGAN
+========================= */
+
+.hero-slogan {
+    font-size: 15px;
+    font-weight: 900;
+    letter-spacing: 4px;
+
+    color: #FFFFFF;
+    margin-bottom: 18px;
+}
+
+.hero-slogan span {
+    color: #00F5FF;
+}
+
+/* =========================
+   DESCRIPTION
+========================= */
+
+.hero-description {
+    max-width: 450px;
+
+    color: #AAB8D0;
+    font-size: 15px;
+    line-height: 1.8;
+
+    margin-bottom: 30px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.hero-button {
+    display: inline-block;
+
+    padding: 14px 25px;
+
+    border: 1px solid #00F5FF;
+    border-radius: 8px;
+
+    background: linear-gradient(
+        90deg,
+        rgba(0, 245, 255, 0.15),
+        rgba(168, 85, 247, 0.15)
+    );
+
+    color: #FFFFFF;
+    text-decoration: none;
+
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 2px;
+
+    transition: 0.3s;
+}
+
+.hero-button span {
+    color: #00F5FF;
+    margin-left: 8px;
+}
+
+.hero-button:hover {
+    background: #00F5FF;
+    color: #080D1C;
+
+    box-shadow:
+        0 0 15px #00F5FF,
+        0 0 30px rgba(0, 245, 255, 0.5);
+
+    transform: translateY(-4px);
+}
+
+/* =========================
+   VECTOR ILLUSTRATION
+========================= */
+
+.hero-illustration {
+    flex: 1;
+    max-width: 500px;
+    text-align: center;
+
+    filter: drop-shadow(
+        0 0 20px rgba(0, 245, 255, 0.15)
+    );
+}
+
+.hero-illustration svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.tech-label {
+    display: inline-block;
+
+    color: #00F5FF;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 4px;
+
+    margin-top: 10px;
+}
+
+/* =========================
+   HERO FOOTER
+========================= */
+
+.hero-bottom {
+    position: absolute;
+    bottom: 20px;
+    left: 8%;
+    right: 8%;
+
+    display: flex;
+    justify-content: space-between;
+
+    color: #64748B;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+/* =========================
+   CONTENT SECTION
+========================= */
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 50px 20px;
+}
+
+section {
+    background: #111A30;
+
+    padding: 30px;
+    margin-bottom: 25px;
+
+    border: 1px solid #263B69;
+    border-radius: 12px;
+
+    transition: 0.3s;
+}
+
+section:hover {
+    border-color: #00F5FF;
+    box-shadow: 0 0 15px rgba(0, 245, 255, 0.1);
+}
+
+section h2 {
+    color: #00F5FF;
+    margin-bottom: 15px;
+}
+
+section p,
+section li {
+    color: #CBD5E1;
+    line-height: 1.8;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #050914;
+    text-align: center;
+    padding: 25px;
+
+    color: #94A3B8;
+    font-size: 13px;
+
+    border-top: 1px solid #263B69;
+}
+
+/* =========================
+   NEON ANIMATION
+========================= */
+
+@keyframes neonPulse {
+    from {
+        text-shadow:
+            0 0 5px #FFFFFF,
+            0 0 10px #A855F7,
+            0 0 20px #A855F7;
+    }
+
+    to {
+        text-shadow:
+            0 0 10px #FFFFFF,
+            0 0 25px #A855F7,
+            0 0 45px #A855F7;
+    }
+}
+
+/* =========================
+   RESPONSIVE MOBILE
+========================= */
+
+@media (max-width: 850px) {
+
+    .hero {
+        padding: 70px 6%;
+    }
+
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text {
+        max-width: 100%;
+    }
+
+    .graffiti-title {
+        transform-origin: center;
+    }
+
+    .neon-line {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-illustration {
+        max-width: 400px;
+        width: 100%;
+    }
+
+    .hero-bottom {
+        left: 6%;
+        right: 6%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .hero {
+        min-height: auto;
+        padding: 60px 20px 75px;
+    }
+
+    .graffiti-title {
+        font-size: 38px;
+    }
+
+    .header-label {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .hero-slogan {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .hero-illustration {
+        max-width: 320px;
+    }
+
+    .hero-bottom {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    section {
+        padding: 22px;
+    }
+}
+.dashboard-button {
+    display: inline-block;
+    margin-left: 12px;
+    padding: 14px 25px;
+
+    border: 1px solid #A855F7;
+    border-radius: 8px;
+
+    color: #FFFFFF;
+    text-decoration: none;
+
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    transition: 0.3s;
+}
+
+.dashboard-button:hover {
+    background: #A855F7;
+    box-shadow: 0 0 20px #A855F7;
+}
+
+@media (max-width: 480px) {
+    .dashboard-button {
+        margin: 12px 0 0;
+    }
+}

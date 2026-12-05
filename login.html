@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login - Sistem Informasi A</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body class="login-page">
+
+    <div class="login-container">
+
+        <div class="login-brand">
+            <div class="brand-icon">SI</div>
+            <h1>SISTEM INFORMASI <span>A</span></h1>
+            <p>STUDENT CLASS PORTAL</p>
+        </div>
+
+        <div class="login-card">
+
+            <h2>Selamat Datang!</h2>
+            <p class="login-description">
+                Silakan masuk untuk mengakses portal kelas.
+            </p>
+
+            <form id="loginForm">
+
+                <label for="username">Username</label>
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Masukkan username"
+                    required
+                >
+
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Masukkan password"
+                    required
+                >
+
+                <label for="role">Masuk sebagai</label>
+                <select id="role" required>
+                    <option value="mahasiswa">Mahasiswa</option>
+                    <option value="admin">Admin Kelas</option>
+                </select>
+
+                <button type="submit" class="login-button">
+                    MASUK KE DASHBOARD →
+                </button>
+
+                <p id="loginMessage" class="login-message"></p>
+
+            </form>
+
+            <a href="index.html" class="back-home">
+                ← Kembali ke Beranda
+            </a>
+
+        </div>
+
+        <p class="login-footer">
+            © 2026 Sistem Informasi A
+        </p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

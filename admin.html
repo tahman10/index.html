@@ -1,0 +1,316 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Admin | Sistem Informasi A</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-page">
+
+    <aside class="admin-sidebar" id="adminSidebar">
+        <div class="admin-brand">
+            <div class="brand-icon">SI</div>
+            <div>
+                <h2>SISTEM INFORMASI</h2>
+                <span>ADMIN PANEL</span>
+            </div>
+        </div>
+
+        <nav class="admin-menu">
+            <p class="menu-label">MENU UTAMA</p>
+
+            <a href="#overview" class="admin-link active">▦ Overview</a>
+            <a href="#mahasiswa" class="admin-link">♙ Data Mahasiswa</a>
+            <a href="#jadwal" class="admin-link">▤ Jadwal Kuliah</a>
+            <a href="#tugas" class="admin-link">▣ Manajemen Tugas</a>
+            <a href="#materi" class="admin-link">▧ Materi Kuliah</a>
+            <a href="#pengumuman" class="admin-link">⚑ Pengumuman</a>
+        </nav>
+
+        <div class="admin-sidebar-bottom">
+            <div class="admin-profile">
+                <div class="admin-avatar">A</div>
+                <div>
+                    <strong id="adminName">Administrator</strong>
+                    <span>Admin Kelas</span>
+                </div>
+            </div>
+
+            <button id="adminLogout" class="admin-logout">
+                ⇥ Keluar
+            </button>
+        </div>
+    </aside>
+
+    <main class="admin-main">
+
+        <header class="admin-topbar">
+            <button id="adminMenuToggle" class="menu-toggle">☰</button>
+            <div>
+                <h1>Dashboard Admin</h1>
+                <p>Kelola kebutuhan kelas Sistem Informasi A.</p>
+            </div>
+            <div class="admin-topbar-tag">ADMIN</div>
+        </header>
+
+        <section id="overview" class="admin-section">
+            <div class="admin-welcome">
+                <div>
+                    <span class="welcome-label">CONTROL CENTER</span>
+                    <h2>Selamat Datang, PAK KORTI!!!</h2>
+                    <p>Berikut ringkasan aktivitas kelas hari ini.</p>
+                </div>
+                <div class="welcome-decoration">SI/A</div>
+            </div>
+
+            <div class="admin-stats">
+                <article class="admin-stat">
+                    <span>Total Mahasiswa</span>
+                    <strong>21</strong>
+                    <small>Mahasiswa terdaftar</small>
+                </article>
+
+                <article class="admin-stat">
+                    <span>Jadwal Kuliah</span>
+                    <strong>12</strong>
+                    <small>Jadwal semester ini</small>
+                </article>
+
+                <article class="admin-stat">
+                    <span>Total Tugas</span>
+                    <strong>08</strong>
+                    <small>Tugas perkuliahan</small>
+                </article>
+
+                <article class="admin-stat">
+                    <span>Materi Kuliah</span>
+                    <strong>15</strong>
+                    <small>Materi tersedia</small>
+                </article>
+            </div>
+        </section>
+
+        <section id="mahasiswa" class="admin-section admin-card">
+            <div class="section-heading">
+                <div>
+                    <span class="section-kicker">STUDENT MANAGEMENT</span>
+                    <h2>Data Mahasiswa</h2>
+                </div>
+                <button class="admin-button" data-message="Fitur tambah mahasiswa akan dibuat pada tahap berikutnya.">
+                    + Tambah Mahasiswa
+                </button>
+            </div>
+
+            <div class="admin-table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nama Mahasiswa</th>
+                            <th>NIM</th>
+                            <th>Gmail</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>01</td>
+                            <td>ADLINA AFRINA</td>
+                            <td>250601003</td>
+                            <td>@gmail.com</td>
+                            <td><span class="status-active">Aktif</span></td>
+                        </tr>
+                        <tr>
+                            <td>02</td>
+                            <td>BAIQ AULIA RIA SASMITA</td>
+                            <td>250601045</td>
+                            <td>@gmail.com</td>
+                            <td><span class="status-active">Aktif</span></td>
+                        </tr>
+                        <tr>
+                            <td>03</td>
+                            <td>BAIQ DIANA REYNA PUTRI</td>
+                            <td>250601001</td>
+                            <td>@gmail.com</td>
+                            <td><span class="status-active">Aktif</span></td>
+                        </tr>
+                        <tr>
+                            <td>04</td>
+                            <td>FADIA MAYLA SARI</td>
+                            <td>250601016</td>
+                            <td>@gmail.com</td>
+                            <td><span class="status-active">Aktif</span></td>
+                        </tr>
+                        <tr>
+                            <td>05</td>
+                            <td>IZWAR MUTTAKIN</td>
+                            <td>250601029</td>
+                            <td>@gmail.com</td>
+                            <td><span class="status-active">Aktif</span></td>
+                        </tr>
+                        <tr>
+                            <td>06</td>
+                            <td>KAMELIA NAJATI</td>
+                            <td>250601015</td>
+                            <td>@gmail.com</td>
+                            <td><span class="status-active">Aktif</span></td>
+                        </tr>
+                        <tr>
+                            <td>07</td>
+                            <td>LENAFRANIKA</td>
+                            <td>250601048</td>
+                            <td>@gmail.com</td>
+                            <td><span class="status-active">Aktif</span></td>
+                        </tr>
+                        <tr>
+                            <td>08</td>
+                            <td>M. IHTIZAN</td>
+                            <td>250601038</td>
+                            <td>@gmail.com</td>
+                            <td><span class="status-active">Aktif</span></td>
+                        </tr>
+                        <tr>
+                            <td>09</td>
+                            <td>M. SADAD HAMIDI</td>
+                            <td>250601071</td>
+                            <td>@gmail.com</td>
+                            <td><span class="status-active">Aktif</span></td>
+                        </tr>
+                        <tr>
+                            <td>10</td>
+                            <td>MARTIN YULIANA</td>
+                            <td>250601064</td>
+                            <td>@gmail.com</td>
+                            <td><span class="status-inactive">Tidak Aktif</span></td>
+                        </tr>
+                        <tr>
+                            <td>11</td>
+                            <td>M. HAZWAR PAWAIZUL ISLAM</td>
+                            <td>250601030</td>
+                            <td>@gmail.com</td>
+                            <td><span class="status-active">Aktif</span></td>
+                        </tr>
+                        <tr>
+                            <td>12</td>
+                            <td>MUH. TAUFIKURRAHMAN</td>
+                            <td>250601041</td>
+                            <td>gubapeak@gmail.com</td>
+                            <td><span class="status-active">Aktif</span></td>
+                        </tr>
+                        <tr>
+                            <td>13</td>
+                            <td>M. Zainul Wathoni</td>
+                            <td>250601063</td>
+                            <td>@gmail.com</td>
+                            <td><span class="status-active">Aktif</span></td>
+                        </tr>
+                        <tr>
+                            <td>14</td>
+                            <td>Naura Novia</td>
+                            <td>250601065</td>
+                            <td>@gmail.com</td>
+                            <td><span class="status-active">Aktif</span></td>
+                        </tr>
+                        <tr>
+                            <td>15</td>
+                            <td>Pazira</td>
+                            <td>250601008</td>
+                            <td>@gmail.com</td>
+                            <td><span class="status-active">Aktif</span></td>
+                        </tr>
+                        <tr>
+                            <td>16</td>
+                            <td>Riama Pebriani Huswandari</td>
+                            <td>250601047</td>
+                            <td>@gmail.com</td>
+                            <td><span class="status-active">Aktif</span></td>
+                        </tr>
+                        <tr>
+                            <td>17</td>
+                            <td>Rini Agustina</td>
+                            <td>250601035</td>
+                            <td>@gmail.com</td>
+                            <td><span class="status-active">Aktif</span></td>
+                        </tr>
+                        <tr>
+                            <td>18</td>
+                            <td>Saskia Mutiara Futri</td>
+                            <td>250601006</td>
+                            <td>@gmail.com</td>
+                            <td><span class="status-active">Aktif</span></td>
+                        </tr>
+                        <tr>
+                            <td>19</td>
+                            <td>Siti Nadiatul Hafizoh</td>
+                            <td>250601062</td>
+                            <td>@gmail.com</td>
+                            <td><span class="status-active">Aktif</span></td>
+                        </tr>
+                        <tr>
+                            <td>20</td>
+                            <td>Umi Atikah</td>
+                            <td>250601022</td>
+                            <td>@gmail.com</td>
+                            <td><span class="status-active">Aktif</span></td>
+                        </tr>
+                        <tr>
+                            <td>21</td>
+                            <td>Yunda Handika Fitri</td>
+                            <td>250601013</td>
+                            <td>@gmail.com</td>
+                            <td><span class="status-active">Aktif</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <div class="admin-content-grid">
+            <section id="jadwal" class="admin-section admin-card">
+                <span class="section-kicker">SCHEDULE MANAGEMENT</span>
+                <h2>Jadwal Kuliah</h2>
+                <p>Kelola jadwal perkuliahan mahasiswa.</p>
+                <button class="admin-button" data-message="Form jadwal kuliah akan dibuat pada tahap berikutnya.">
+                    + Tambah Jadwal
+                </button>
+            </section>
+
+            <section id="tugas" class="admin-section admin-card">
+                <span class="section-kicker">ASSIGNMENT MANAGEMENT</span>
+                <h2>Manajemen Tugas</h2>
+                <p>Atur tugas dan batas pengumpulan mahasiswa.</p>
+                <button class="admin-button" data-message="Form tugas akan dibuat pada tahap berikutnya.">
+                    + Tambah Tugas
+                </button>
+            </section>
+
+            <section id="materi" class="admin-section admin-card">
+                <span class="section-kicker">LEARNING MATERIALS</span>
+                <h2>Materi Kuliah</h2>
+                <p>Kelola materi pembelajaran kelas.</p>
+                <button class="admin-button" data-message="Form materi akan dibuat pada tahap berikutnya.">
+                    + Tambah Materi
+                </button>
+            </section>
+
+            <section id="pengumuman" class="admin-section admin-card">
+                <span class="section-kicker">ANNOUNCEMENT</span>
+                <h2>Pengumuman</h2>
+                <p>Sampaikan informasi terbaru kepada mahasiswa.</p>
+                <button class="admin-button" data-message="Form pengumuman akan dibuat pada tahap berikutnya.">
+                    + Buat Pengumuman
+                </button>
+            </section>
+        </div>
+
+        <footer class="admin-footer">
+            © 2026 Sistem Informasi A — Admin Panel
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
